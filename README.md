@@ -39,6 +39,7 @@ I work end to end. I map the real operation, design the solution, build it, depl
 
 ### 📫 Let's talk
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Diogenes%20Kollyns-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ribeirodiogenes/)
 [![Website](https://img.shields.io/badge/Website-klautomation.io-111111?logo=googlechrome&logoColor=white)](https://klautomation.io)
 
 📍 Hortolândia, São Paulo · Brazil
