@@ -1,4 +1,4 @@
-# Hi, I'm Diogenes 👋
+# Hey, I'm Diogenes 
 
 ### Forward Deployed AI Engineer
 
